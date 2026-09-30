@@ -1,4 +1,4 @@
-**CCST**：酒馆里用 Claude 的懒人层。不管 Claude 从哪来，装上就是最好的状态。
+**CCST**（4.0 起主线只适配原版 SillyTavern）：酒馆里用 Claude 的懒人层。不管 Claude 从哪来，装上就是最好的状态。
 
 - 安装和快速开始看 [README](https://github.com/kcgoofee-jpg/CCST#快速开始)。
 - 用起来的细节看左边「使用」各页。
@@ -12,4 +12,5 @@
 <img src="https://raw.githubusercontent.com/kcgoofee-jpg/CCST/main/docs/assets/panel-reason.png" width="180">
 <img src="https://raw.githubusercontent.com/kcgoofee-jpg/CCST/main/docs/assets/panel-status.png" width="180">
 <img src="https://raw.githubusercontent.com/kcgoofee-jpg/CCST/main/docs/assets/panel-check.png" width="180">
+<img src="https://raw.githubusercontent.com/kcgoofee-jpg/CCST/main/docs/assets/panel-settings.png" width="180">
 </p>
