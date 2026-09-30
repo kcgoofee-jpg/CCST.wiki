@@ -1,19 +1,9 @@
 **[首页](Home)**
 
-**使用**
-- [首次引导](首次引导)
-- [面板](面板)
-- [酒馆工具](酒馆工具)
-- [省额度：缓存](省额度缓存)
-- [手机](手机)
-- [服务器与 Docker](服务器与-Docker)
-- [Windows 和 Termux](Windows-和-Termux)
-- [其他（手机 / TT / Mac）](其他)
-- [常见问题](常见问题)
-- [高级设置](高级设置)
-
-**项目**
+- [使用指南](使用指南)（按三种用法：原版酒馆 / TT 与手机 / 服务器）
 - [路线图](路线图)
 - [产品定位](产品定位)
 - [架构](架构)
 - [版本规范](版本规范)
+
+[README（中文）](https://github.com/kcgoofee-jpg/CCST#readme) · [English](https://github.com/kcgoofee-jpg/CCST/blob/main/README.en.md)

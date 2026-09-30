@@ -1,7 +1,7 @@
 **CCST**（4.0 起主线只适配原版 SillyTavern）：酒馆里用 Claude 的懒人层。不管 Claude 从哪来，装上就是最好的状态。
 
 - 安装和快速开始看 [README](https://github.com/kcgoofee-jpg/CCST#快速开始)。
-- 用起来的细节看左边「使用」各页。
+- 用起来的细节看[使用指南](使用指南)：按三种用法（原版酒馆 / TT 与手机 / 服务器）分节。
 - 接下来做什么看 [路线图](路线图) 和 [项目看板](https://github.com/users/kcgoofee-jpg/projects/1)。
 - 出问题或有建议：[提交问题](https://github.com/kcgoofee-jpg/CCST/issues/new/choose)。
 
@@ -12,5 +12,4 @@
 <img src="https://raw.githubusercontent.com/kcgoofee-jpg/CCST/main/docs/assets/panel-reason.png" width="180">
 <img src="https://raw.githubusercontent.com/kcgoofee-jpg/CCST/main/docs/assets/panel-status.png" width="180">
 <img src="https://raw.githubusercontent.com/kcgoofee-jpg/CCST/main/docs/assets/panel-check.png" width="180">
-<img src="https://raw.githubusercontent.com/kcgoofee-jpg/CCST/main/docs/assets/panel-settings.png" width="180">
 </p>
