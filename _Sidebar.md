@@ -8,6 +8,7 @@
 - [手机](手机)
 - [服务器与 Docker](服务器与-Docker)
 - [Windows 和 Termux](Windows-和-Termux)
+- [其他（手机 / TT / Mac）](其他)
 - [常见问题](常见问题)
 - [高级设置](高级设置)
 
